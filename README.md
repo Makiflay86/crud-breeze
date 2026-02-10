@@ -13,9 +13,8 @@ Este proyecto es una aplicación web desarrollada con **Laravel 12** y **Breeze*
 
 1. Clonar el repositorio:
    ```bash
-        git clone https://github.com/Makiflay86/DWES.git
+        git clone https://github.com/Makiflay86/crud-breeze.git
     ```
-    >**Nota:** Tienes que dirigirte a `LARAVEL>CRUD-Breeze` donde se encontarar este CRUD.
 
 2. Instalar dependencias de PHP y JS:
 
